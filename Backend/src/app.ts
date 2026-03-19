@@ -2,6 +2,7 @@ import express from 'express';
 import morgan from 'morgan';
 import cors from 'cors';
 import { errorHandler } from './middlewares/error.middleware';
+import convergenteRoutes from './routes/Convergente.routes';
 
 const app = express();
 
@@ -24,6 +25,10 @@ app.use(morgan('dev'));
 app.get('/', (_req, res) => {
   res.send('✅ Sistema de Tickets - API funcionando');
 });
+
+/* ─ Rutas de la API ─ */
+app.use('/api/convergente', convergenteRoutes);
+
 /* ─ Manejo centralizado de errores ─ */
 app.use(errorHandler);
 
