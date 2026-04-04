@@ -11,12 +11,7 @@ export class AltaService {
   public async existeHojaDiagnostico(codigoDiagn: string, numeroFormu: string): Promise<boolean> {
     const query = `SELECT 1 FROM PAC_HojaDiag WHERE PAC_HOJ_TipoFormu = '04'AND PAC_HOJ_TipoDiagn = '02' AND PAC_HOJ_NumerFormu = :numeroFormu AND PAC_HOJ_CodigDiagnC10 = :codigoDiagn`;
     const resultado = await sequelize.query(query, { type: QueryTypes.SELECT,replacements: { numeroFormu, codigoDiagn }}) as any[];
-    return resultado.length > 0;
-  }
-
-  public async ejecutarUrgIngresarCie10(codigoDiagn: string, numeroFormu: string,tipoFormu: string): Promise<void> {
-    const query = `EXEC dbo.URG_IngresarCie10 @PAC_HOJ_CodigDiagn = :codigoDiagn, @RPA_FOR_NumerFormu = :numeroFormu, @RPA_FOR_TipoFormu = :tipoFormu`;
-    await sequelize.query(query, { replacements: { codigoDiagn, numeroFormu, tipoFormu }});
+    return resultado.length > 0 ? true : false;
   }
 
   public async ejecutarConvergenteAlta(codigoDiagn: string, numeroFormu: string ): Promise<void> {
@@ -42,13 +37,9 @@ export class AltaService {
         return false;
       }
 
-      const existiaAntes = await this.existeHojaDiagnostico(codigoDiagn, numeroFormu);
+      const existeRegistro = await this.existeHojaDiagnostico(codigoDiagn, numeroFormu);
 
-      await this.ejecutarUrgIngresarCie10(codigoDiagn, numeroFormu, tipoFormu);
-
-      const existeDespues = await this.existeHojaDiagnostico(codigoDiagn, numeroFormu);
-
-      if (!existiaAntes && existeDespues) {
+      if (existeRegistro) {
         await this.ejecutarConvergenteAlta(codigoDiagn, numeroFormu);
         console.log(`✅ Se ejecutó convergente para DAU ${numeroFormu}, diagnóstico ${codigoDiagn}`);
         return true;

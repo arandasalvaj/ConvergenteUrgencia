@@ -1,5 +1,4 @@
 import { sequelize } from '../config/databaseConvergente';
-import { QueryTypes } from 'sequelize';
 
 /**
  * Servicio para gestionar operaciones de Categorización
@@ -14,7 +13,7 @@ import { QueryTypes } from 'sequelize';
  */
 export class AdmisionService {
   
-  public async registrarAdmisionGrabaFormNet(RPA_FOR_NumerFormu: string, CON_CON_Codigo: string|null, TAB_FormaPagoCodigo: string, TAB_TipoBenefCodigo: string, TAB_TipoFormuCodigo: string): Promise<boolean> {
+  public async registrarAdmisionGrabaFormNet(RPA_FOR_NumerFormu: string, CON_CON_Codigo: string, TAB_FormaPagoCodigo: string, TAB_TipoBenefCodigo: string, TAB_TipoFormuCodigo: string): Promise<boolean> {
     try {
       const tipoFormu = TAB_TipoFormuCodigo.trim();
       if (tipoFormu !== '04') {

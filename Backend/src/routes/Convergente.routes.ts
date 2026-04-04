@@ -22,4 +22,6 @@ router.get('/registrar-convergente-atencion-GrabarRegistro', Atencion.registrarC
 router.get('/registrar-convergente-atencion-TipoCama', Atencion.registrarConvergenteAtencionTipoCama);
 router.get('/registrar-convergente-atencion-TipoDau', Atencion.registrarConvergenteAtencionTipoDau);
 
+
+
 export default router;

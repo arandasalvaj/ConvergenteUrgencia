@@ -1,0 +1,241 @@
+import { provideIcons } from '@ng-icons/core';
+import {
+  // Navigation
+  lucideArrowLeft,
+  lucideChevronRight,
+  lucideChevronDown,
+  lucideChevronUp,
+  lucideMenu,
+  lucideX,
+
+  // Theme
+  lucideSun,
+  lucideMoon,
+
+  // Actions
+  lucideLogOut,
+  lucideDownload,
+  lucideUpload,
+  lucideCloudUpload,
+  lucideTrash2,
+  lucideEdit,
+  lucidePlus,
+  lucideSearch,
+  lucideRefreshCw,
+  lucideCheck,
+  lucideCheckCircle,
+  lucideLoader2,
+  lucideAlertTriangle,
+
+  // Medical/Hospital
+  lucideHospital,
+  lucideBuilding2,
+  lucideBedDouble,
+  lucideBaby,
+  lucideUsers,
+  lucideBrain,
+  lucideScissors,
+  lucideStethoscope,
+  lucidePill,
+  lucideSyringe,
+  lucideHeart,
+  lucideHeartPulse,
+  lucideDroplet,
+  lucideActivity,
+  lucideAmbulance,
+  lucideMicroscope,
+  lucideFlaskConical,
+  lucidePersonStanding,
+  lucideEye,
+  lucideBone,
+  lucideScan,
+
+  // General
+  lucideHome,
+  lucideClipboardList,
+  lucideClipboard,
+  lucideHandshake,
+  lucideUtensilsCrossed,
+  lucideSparkles,
+  lucideWrench,
+  lucideCog,
+  lucideSettings,
+  lucidePhone,
+  lucideBarChart3,
+  lucideShoppingCart,
+  lucideUserCircle,
+  lucideFileText,
+  lucideFileSpreadsheet,
+  lucideGlasses,
+  lucideShieldCheck,
+  lucideAlertCircle,
+  lucideInfo,
+  lucideLock,
+  lucideCalendar,
+  lucideFolder,
+  lucideFolderOpen,
+  lucideFile,
+  lucideFileUp,
+  lucideFilePlus,
+} from '@ng-icons/lucide';
+
+/**
+ * Provider de iconos compartidos
+ * Importar en componentes: providers: [SHARED_ICONS]
+ */
+export const SHARED_ICONS = provideIcons({
+  // Navigation
+  lucideArrowLeft,
+  lucideChevronRight,
+  lucideChevronDown,
+  lucideChevronUp,
+  lucideMenu,
+  lucideX,
+
+  // Theme
+  lucideSun,
+  lucideMoon,
+
+  // Actions
+  lucideLogOut,
+  lucideDownload,
+  lucideUpload,
+  lucideCloudUpload,
+  lucideTrash2,
+  lucideEdit,
+  lucidePlus,
+  lucideSearch,
+  lucideRefreshCw,
+  lucideCheck,
+  lucideCheckCircle,
+  lucideLoader2,
+  lucideAlertTriangle,
+
+  // Medical/Hospital
+  lucideHospital,
+  lucideBuilding2,
+  lucideBedDouble,
+  lucideBaby,
+  lucideUsers,
+  lucideBrain,
+  lucideScissors,
+  lucideStethoscope,
+  lucidePill,
+  lucideSyringe,
+  lucideHeart,
+  lucideHeartPulse,
+  lucideDroplet,
+  lucideActivity,
+  lucideAmbulance,
+  lucideMicroscope,
+  lucideFlaskConical,
+  lucidePersonStanding,
+  lucideEye,
+  lucideBone,
+  lucideScan,
+
+  // General
+  lucideHome,
+  lucideClipboardList,
+  lucideClipboard,
+  lucideHandshake,
+  lucideUtensilsCrossed,
+  lucideSparkles,
+  lucideWrench,
+  lucideCog,
+  lucideSettings,
+  lucidePhone,
+  lucideBarChart3,
+  lucideShoppingCart,
+  lucideUserCircle,
+  lucideFileText,
+  lucideFileSpreadsheet,
+  lucideGlasses,
+  lucideShieldCheck,
+  lucideAlertCircle,
+  lucideInfo,
+  lucideLock,
+  lucideCalendar,
+  lucideFolder,
+  lucideFolderOpen,
+  lucideFile,
+  lucideFileUp,
+  lucideFilePlus,
+});
+
+/**
+ * Mapeo de nombres amigables a nombres de iconos lucide
+ */
+export const ICON_NAME_MAP: Record<string, string> = {
+  // Hospital/Building
+  'hospital': 'lucideHospital',
+  'building': 'lucideBuilding2',
+  'bed': 'lucideBedDouble',
+  // Medical
+  'baby': 'lucideBaby',
+  'users': 'lucideUsers',
+  'brain': 'lucideBrain',
+  'scissors': 'lucideScissors',
+  'stethoscope': 'lucideStethoscope',
+  'pill': 'lucidePill',
+  'syringe': 'lucideSyringe',
+  'heart': 'lucideHeart',
+  'heartPulse': 'lucideHeartPulse',
+  'droplet': 'lucideDroplet',
+  'activity': 'lucideActivity',
+  'ambulance': 'lucideAmbulance',
+  'microscope': 'lucideMicroscope',
+  'flask': 'lucideFlaskConical',
+  'person': 'lucidePersonStanding',
+  'eye': 'lucideEye',
+  'bone': 'lucideBone',
+  'scan': 'lucideScan',
+  // General
+  'home': 'lucideHome',
+  'clipboard': 'lucideClipboardList',
+  'clipboardCheck': 'lucideClipboard',
+  'handshake': 'lucideHandshake',
+  'utensils': 'lucideUtensilsCrossed',
+  'sparkles': 'lucideSparkles',
+  'wrench': 'lucideWrench',
+  'cog': 'lucideCog',
+  'settings': 'lucideSettings',
+  'phone': 'lucidePhone',
+  'chart': 'lucideBarChart3',
+  'cart': 'lucideShoppingCart',
+  'userCircle': 'lucideUserCircle',
+  'file': 'lucideFileText',
+  'fileSpreadsheet': 'lucideFileSpreadsheet',
+  'glasses': 'lucideGlasses',
+  // Navigation
+  'arrowLeft': 'lucideArrowLeft',
+  'chevronRight': 'lucideChevronRight',
+  'chevronDown': 'lucideChevronDown',
+  'chevronUp': 'lucideChevronUp',
+  // Theme
+  'sun': 'lucideSun',
+  'moon': 'lucideMoon',
+  // Actions
+  'logout': 'lucideLogOut',
+  'download': 'lucideDownload',
+  'upload': 'lucideUpload',
+  'trash': 'lucideTrash2',
+  'edit': 'lucideEdit',
+  'plus': 'lucidePlus',
+  'search': 'lucideSearch',
+  'refresh': 'lucideRefreshCw',
+  'check': 'lucideCheck',
+  'checkCircle': 'lucideCheckCircle',
+  'alert': 'lucideAlertCircle',
+  'info': 'lucideInfo',
+  'calendar': 'lucideCalendar',
+  'folder': 'lucideFolder',
+  'folderOpen': 'lucideFolderOpen',
+};
+
+/**
+ * Obtiene el nombre del icono lucide desde un nombre amigable
+ */
+export function getIconName(friendlyName: string): string {
+  return ICON_NAME_MAP[friendlyName] || 'lucideFileText';
+}

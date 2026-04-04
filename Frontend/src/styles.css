@@ -1,0 +1,152 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+/* ============================================
+   THEME SYSTEM - Light/Dark Mode
+   ============================================ */
+
+:root {
+  /* Default: Light Mode */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #e2e8f0;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f1f5f9;
+  --bg-accent: #3b82f6;
+
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  --border-color: #cbd5e1;
+  --border-light: #e2e8f0;
+
+  --gradient-from: #f0f9ff;
+  --gradient-via: #e0f2fe;
+  --gradient-to: #f0f9ff;
+
+  --card-bg: rgba(255, 255, 255, 0.9);
+  --card-border: rgba(148, 163, 184, 0.3);
+  --card-shadow: rgba(0, 0, 0, 0.1);
+
+  --header-bg: rgba(255, 255, 255, 0.8);
+  --header-border: rgba(148, 163, 184, 0.3);
+
+  --accent-blue: #3b82f6;
+  --accent-purple: #8b5cf6;
+  --accent-emerald: #10b981;
+  --accent-red: #ef4444;
+
+  --bubble-opacity: 0.15;
+}
+
+:root.dark {
+  /* Dark Mode */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-card: #1e293b;
+  --bg-card-hover: #334155;
+  --bg-accent: #3b82f6;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0f172a;
+
+  --border-color: #334155;
+  --border-light: #475569;
+
+  --gradient-from: #0f172a;
+  --gradient-via: #1e3a5f;
+  --gradient-to: #0f172a;
+
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --card-shadow: rgba(0, 0, 0, 0.3);
+
+  --header-bg: rgba(255, 255, 255, 0.1);
+  --header-border: rgba(255, 255, 255, 0.2);
+
+  --bubble-opacity: 0.2;
+}
+
+/* Smooth transitions for theme changes */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* ============================================
+   REUSABLE COMPONENT CLASSES
+   ============================================ */
+
+/* Page Backgrounds */
+.page-bg {
+  @apply min-h-screen transition-all duration-300;
+}
+
+/* Cards */
+.theme-card {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
+  @apply rounded-2xl backdrop-blur-sm transition-all duration-300;
+}
+
+.theme-card:hover {
+  background-color: var(--bg-card-hover);
+}
+
+/* Headers */
+.theme-header {
+  background-color: var(--header-bg);
+  border-color: var(--header-border);
+  @apply backdrop-blur-sm border-b;
+}
+
+/* Buttons */
+.btn-back {
+  @apply flex items-center gap-2 px-4 py-2 rounded-lg transition-all duration-300;
+}
+
+.btn-theme-toggle {
+  @apply p-2 rounded-lg transition-all duration-300;
+}
+
+/* Text Colors */
+.text-heading {
+  color: var(--text-primary);
+}
+
+.text-body {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
